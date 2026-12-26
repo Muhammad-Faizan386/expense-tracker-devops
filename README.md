@@ -20,4 +20,4 @@ docker run -p 5000:5000 expense-tracker
 Then open http://localhost:5000/expenses
 
 ## Screenshot
-![Expenses endpoint](screenshot.png)
+![Expenses endpoint](Screenshot.png)
